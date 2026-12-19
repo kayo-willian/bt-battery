@@ -114,7 +114,7 @@ Connection and low-battery alerts use thresholds of 20%, 10% and 5%. Repeated al
 
 ### CLI
 
-The examples below assume the CLI command is available on PATH.
+The examples below assume the CLI command is available on PATH. If you installed the CLI in the virtual environment described above, use `.venv/bin/bt-battery` in place of `bt-battery` when running these examples from the repository root.
 
 ```bash
 ## List Bluetooth audio devices known to BlueZ
